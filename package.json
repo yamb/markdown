@@ -53,8 +53,8 @@
     "property-information": "^7.2.0"
   },
   "devDependencies": {
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "yamb": "1.1.0"
   },
   "peerDependencies": {
